@@ -16,3 +16,5 @@ dist/
 
 # Bun standalone build intermediates.
 *.bun-build
+.direnv/
+.pre-commit-config.yaml
